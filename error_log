@@ -1,0 +1,2 @@
+[21-May-2025 02:42:24 UTC] PHP Warning:  require_once(/home/namastes/namastesound.com/public/index.php): failed to open stream: No such file or directory in /home/namastes/namastesound.com/server.php on line 21
+[21-May-2025 02:42:24 UTC] PHP Fatal error:  require_once(): Failed opening required '/home/namastes/namastesound.com/public/index.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/namastes/namastesound.com/server.php on line 21
